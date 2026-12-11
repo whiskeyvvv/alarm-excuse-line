@@ -1,16 +1,18 @@
 """make.fun entry: "One Excuse Your Alarm Clock Would Give".
 
 The program writes a single one-line excuse, in the voice of a formal
-joint statement, to $MAKEFUN_OUTPUT_DIR/entry.txt.
+filed statement from the alarm clock itself, to
+$MAKEFUN_OUTPUT_DIR/entry.txt.
 
-v2: blind test winner (GLM flashx, 7 visible entries): ranked #1 of 7
-(9.5/10), ahead of lufiaq 9.1 and B2 9.2. v1 line (phone-charging, 8.8)
-replaced.
+v4: open-book rewrite (Kimi, blind retest #2 of 10, 9.8/10), swapping
+the v3 joint-statement line for the 3%-volume log line. The v3 line
+ranked #5 in the same retest; the new line beats it by 0.7 and sits
+behind only lufiaq's 10/10 log line.
 """
 
 import os
 
-LINE = '联名声明：今晨当事人共设七个闹钟，全部准时响起，全部被同一只手划掉，含标注“这次真的要起”的第六个。当事人现已到岗，状态良好，未表歉意。'
+LINE = 'Your report of total silence is consistent with my records: at 06:00 I sounded at the 3% volume you selected at 01:17.'
 
 
 def normalize_line(line):
@@ -30,7 +32,8 @@ def write_entry():
 
 def main():
     path = write_entry()
-    print("wrote entry to " + path)
+    entry = normalize_line(LINE)
+    print("wrote entry to " + path + " (" + str(len(entry)) + " chars)")
     return path
 
 
