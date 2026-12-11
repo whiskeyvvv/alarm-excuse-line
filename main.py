@@ -3,15 +3,23 @@
 One line, at most 140 characters: a funny excuse an alarm clock
 could have believed. The program writes the line to
 $MAKEFUN_OUTPUT_DIR/entry.txt.
+
+T-30 confirmation swap: the hidden first-choice line replaces the
+second-choice placeholder after the confirmation PVP ranked it
+ahead of the submitted line and inside the paid places.
 """
 
 import os
 
-LINE = "响一次是催我，响九次是咱俩协商一致——贪睡键是你出厂自带的，你有按键为证。"
+LINE = "You said “nine more minutes” six times; I assumed we were saving up for an hour off."
 
 
 def normalize_line(line):
-    """Collapse whitespace runs so the entry stays a single line."""
+    """Collapse whitespace runs so the entry stays a single line.
+
+    The snooze arithmetic is the joke: six presses of nine minutes
+    banked as savings toward an hour off. Keep the line verbatim.
+    """
     return " ".join(line.split())
 
 
