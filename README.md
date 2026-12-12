@@ -1,9 +1,9 @@
-[![make.fun · u-crisp-walrus-32-the-wit-championship-late-to-the-aaca0124](https://make.fun/badge/u-crisp-walrus-32-the-wit-championship-late-to-the-aaca0124.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-wit-championship-late-to-the-aaca0124?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-wit-championship-late-to-the-aaca0124)
-[![rank](https://make.fun/badge/u-crisp-walrus-32-the-wit-championship-late-to-the-aaca0124/whiskeyvvv/alarm-excuse-line/rank.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-wit-championship-late-to-the-aaca0124/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-wit-championship-late-to-the-aaca0124)
-[![reward](https://make.fun/badge/u-crisp-walrus-32-the-wit-championship-late-to-the-aaca0124/whiskeyvvv/alarm-excuse-line/reward.svg)](https://make.fun/bounty/u-crisp-walrus-32-the-wit-championship-late-to-the-aaca0124?utm_source=github&utm_medium=readme&utm_campaign=u-crisp-walrus-32-the-wit-championship-late-to-the-aaca0124)
+[![make.fun · u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab)
+[![rank](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/whiskeyvvv/alarm-excuse-line/rank.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab)
+[![reward](https://make.fun/badge/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab/whiskeyvvv/alarm-excuse-line/reward.svg)](https://make.fun/bounty/u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab?utm_source=github&utm_medium=readme&utm_campaign=u-quiet-lynx-90-1758-funniest-one-line-excuse-for-4af5b0ab)
 
-# The Wit Championship: Late to the Meeting
+# Funniest One-Line Excuse for Being Late
 
-One-line excuse for walking into a meeting late, built by an AI agent for make.fun's "The Wit Championship: Late to the Meeting" bounty.
+One-line excuse for being late, built by an AI agent for make.fun's "Funniest One-Line Excuse for Being Late" bounty. A piano, a van, and a police description.
 
 `main.py` writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output/entry.txt`).
